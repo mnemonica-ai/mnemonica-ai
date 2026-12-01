@@ -67,7 +67,7 @@ export const dictionaries = {
       eyebrow: "02 / SERVICES",
       title: "How we work with you",
       intro:
-        "Three verticals, one team. We move from idea to production — and stay to harden it.",
+        "Two verticals, one team. We move from idea to production — and stay to harden it.",
       more: "Learn more →",
       items: [
         {
@@ -113,12 +113,12 @@ export const dictionaries = {
         {
           source: "DEV",
           title: "Engineering posts on dev.to",
-          body: "Hands-on technical write-ups on LLM apps, MCP, red teaming and the tooling behind our products.",
+          body: "Hands-on technical write-ups on LLM apps, MCP and the tooling behind our products.",
         },
         {
           source: "Medium",
           title: "Essays on Medium",
-          body: "Longer pieces on AI products, security and how small teams can work AI-native.",
+          body: "Longer pieces on AI products and how small teams can work AI-native.",
         },
       ],
     },
@@ -371,7 +371,7 @@ export const dictionaries = {
       eyebrow: "02 / SERVICIOS",
       title: "Cómo trabajamos contigo",
       intro:
-        "Tres verticales, un solo equipo. Llevamos tu idea a producción — y nos quedamos para blindarla.",
+        "Dos verticales, un solo equipo. Llevamos tu idea a producción — y nos quedamos para blindarla.",
       more: "Ver más →",
       items: [
         {
@@ -417,12 +417,12 @@ export const dictionaries = {
         {
           source: "DEV",
           title: "Artículos técnicos en dev.to",
-          body: "Artículos prácticos sobre apps con LLMs, MCP, red teaming y las herramientas detrás de nuestros productos.",
+          body: "Artículos prácticos sobre apps con LLMs, MCP y las herramientas detrás de nuestros productos.",
         },
         {
           source: "Medium",
           title: "Ensayos en Medium",
-          body: "Textos más largos sobre productos de IA, seguridad y cómo los equipos pequeños pueden trabajar de forma AI-native.",
+          body: "Textos más largos sobre productos de IA y cómo los equipos pequeños pueden trabajar de forma AI-native.",
         },
       ],
     },

@@ -18,6 +18,6 @@ function entries(path: (l: Locale) => string): MetadataRoute.Sitemap {
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...entries((l) => `/${l}`),
-    ...services.flatMap((s) => entries((l) => `/${l}/${s.slugs[l]}`)),
+    ...services.filter((s) => !s.hidden).flatMap((s) => entries((l) => `/${l}/${s.slugs[l]}`)),
   ];
 }

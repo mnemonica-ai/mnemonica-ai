@@ -47,7 +47,6 @@ export async function generateMetadata({
       "AI lab",
       "AI products",
       "AI consulting",
-      "AI red teaming",
       "AI integration",
       "mnemonica",
     ],

@@ -16,12 +16,12 @@ const SITE = "https://mnemonica.ai";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return locales.flatMap((lang) => services.map((s) => ({ lang, slug: s.slugs[lang] })));
+  return locales.flatMap((lang) => services.filter((s) => !s.hidden).map((s) => ({ lang, slug: s.slugs[lang] })));
 }
 
 function resolve(lang: string, slug: string) {
   if (!isLocale(lang)) notFound();
-  const i = services.findIndex((s) => s.slugs[lang] === slug);
+  const i = services.findIndex((s) => !s.hidden && s.slugs[lang] === slug);
   if (i === -1) notFound();
   const paths = Object.fromEntries(
     locales.map((l) => [l, `/${l}/${services[i].slugs[l]}`]),

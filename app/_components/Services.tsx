@@ -26,7 +26,7 @@ export function Services({ t, lang }: { t: Dict["services"]; lang: Locale }) {
           gap: 20,
         }}
       >
-        {services.map((s, i) => (
+        {services.map((s, i) => !s.hidden && (
           <a
             key={s.num}
             href={`/${lang}/${s.slugs[lang]}`}

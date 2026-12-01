@@ -82,6 +82,7 @@ export const apps: App[] = [
 export type Service = {
   num: string;
   slugs: { en: string; es: string }; // /[lang]/[slug] service page
+  hidden?: true; // kept in data (index-aligned with _dict.ts) but not shown, routed or listed
   examples: string[]; // app names shown as portfolio examples
 };
 
@@ -92,12 +93,13 @@ export const services: Service[] = [
     examples: ["Le Confidant", "DeepPress"],
   },
   {
-    num: "02",
+    num: "03",
+    hidden: true,
     slugs: { en: "ai-red-teaming", es: "red-teaming-ia" },
     examples: ["Red Teaming Latent Spaces", "Le Confidant"],
   },
   {
-    num: "03",
+    num: "02",
     slugs: { en: "ai-integration-consulting", es: "consultoria-integracion-ia" },
     examples: ["Oshepherd", "DeepPress"],
   },
