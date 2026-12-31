@@ -38,28 +38,32 @@ export const dictionaries = {
           tags: ["open source", "python", "llmops"],
         },
         {
-          copy: "Talk to your sites. A public registry of WordPress, Ghost & Substack sites with Model Context Protocol support — connect AI agents and chatbots to your favorite publishing platforms.",
-          tags: ["mcp", "infra", "registry"],
-        },
-        {
-          copy: "Fan-made, open-source desktop player for the Aadam Jacobs Collection on the Internet Archive — built with Tauri, React and TypeScript, with a multi-theme UI and a custom HTML5 audio engine.",
-          tags: ["desktop", "open source", "music"],
+          copy: "A fast, free diff and merge tool for macOS and Linux — a rewrite of Meld in Blood. Compare files, folders and images, resolve three-way merges, with Git integration and a terminal mode for coding agents.",
+          tags: ["open source", "dev tools", "alpha"],
         },
         {
           copy: "Hands-on examples for red teaming latent spaces and protecting LLM apps — a notebook-driven toolkit for exploring AI security workflows.",
           tags: ["ai security", "red teaming", "llm"],
         },
         {
+          copy: "Fan-made, open-source desktop player for the Aadam Jacobs Collection on the Internet Archive — built with Tauri, React and TypeScript, with a multi-theme UI and a custom HTML5 audio engine.",
+          tags: ["desktop", "open source", "music"],
+        },
+        {
+          copy: "Talk to your sites. A public registry of WordPress, Ghost & Substack sites with Model Context Protocol support — connect AI agents and chatbots to your favorite publishing platforms.",
+          tags: ["mcp", "infra", "registry"],
+        },
+        {
           copy: "Capstone research project exploring ensembles of Generative Adversarial Networks as a data augmentation technique for Alzheimer's MRI studies.",
           tags: ["research", "gan", "health ai"],
         },
         {
-          copy: "A mindful take on the classic puzzle game — Tetris reimagined with a calm aesthetic and relaxing pace. Drop blocks, clear lines, unwind.",
-          tags: ["game", "web", "for fun"],
-        },
-        {
           copy: "A Spanish-language literary magazine — short stories, author city guides, book previews, a literary horoscope and plenty of bookish humor for book lovers.",
           tags: ["content", "literature", "live"],
+        },
+        {
+          copy: "A mindful take on the classic puzzle game — Tetris reimagined with a calm aesthetic and relaxing pace. Drop blocks, clear lines, unwind.",
+          tags: ["game", "web", "for fun"],
         },
       ],
     },
@@ -342,28 +346,32 @@ export const dictionaries = {
           tags: ["código abierto", "python", "llmops"],
         },
         {
-          copy: "Habla con tus sitios. Un registro público de sitios WordPress, Ghost y Substack con soporte para el Model Context Protocol — conecta agentes de IA y chatbots a tus plataformas de publicación favoritas.",
-          tags: ["mcp", "infraestructura", "registro"],
-        },
-        {
-          copy: "Reproductor de escritorio hecho por fans y de código abierto para la Aadam Jacobs Collection de Internet Archive — construido con Tauri, React y TypeScript, con interfaz multitema y motor de audio HTML5 propio.",
-          tags: ["desktop", "código abierto", "música"],
+          copy: "Una herramienta rápida y libre de diff y merge para macOS y Linux — una reescritura de Meld en Blood. Compara archivos, carpetas e imágenes, resuelve merges a tres vías, con integración Git y un modo terminal para agentes de código.",
+          tags: ["código abierto", "dev tools", "alpha"],
         },
         {
           copy: "Ejemplos prácticos para hacer red teaming de espacios latentes y proteger apps con LLMs — un toolkit basado en notebooks para explorar flujos de ciberseguridad de IA.",
           tags: ["seguridad IA", "red teaming", "llm"],
         },
         {
+          copy: "Reproductor de escritorio hecho por fans y de código abierto para la Aadam Jacobs Collection de Internet Archive — construido con Tauri, React y TypeScript, con interfaz multitema y motor de audio HTML5 propio.",
+          tags: ["desktop", "código abierto", "música"],
+        },
+        {
+          copy: "Habla con tus sitios. Un registro público de sitios WordPress, Ghost y Substack con soporte para el Model Context Protocol — conecta agentes de IA y chatbots a tus plataformas de publicación favoritas.",
+          tags: ["mcp", "infraestructura", "registro"],
+        },
+        {
           copy: "Proyecto final de investigación que explora ensambles de Redes Generativas Adversarias (GAN) como técnica de aumento de datos para el estudio del Alzheimer con resonancias magnéticas.",
           tags: ["investigación", "gan", "salud IA"],
         },
         {
-          copy: "Una versión zen del clásico juego de puzzles — Tetris reimaginado con una estética serena y un ritmo pausado. Suelta bloques, completa líneas, relájate.",
-          tags: ["juego", "web", "diversión"],
-        },
-        {
           copy: "Una revista de literatura en español — cuentos, guías literarias de ciudades, adelantos de libros, un horóscopo literario y mucho humor para amantes de la lectura.",
           tags: ["contenido", "literatura", "en vivo"],
+        },
+        {
+          copy: "Una versión zen del clásico juego de puzzles — Tetris reimaginado con una estética serena y un ritmo pausado. Suelta bloques, completa líneas, relájate.",
+          tags: ["juego", "web", "diversión"],
         },
       ],
     },
