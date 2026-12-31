@@ -38,7 +38,7 @@ export const dictionaries = {
           tags: ["open source", "python", "llmops"],
         },
         {
-          copy: "A fast, free diff and merge tool for macOS and Linux — a rewrite of Meld in Blood. Compare files, folders and images, resolve three-way merges, with Git integration and a terminal mode for coding agents.",
+          copy: "A fast, free diff and merge tool for macOS (Apple silicon) and Linux — a rewrite of Meld in Blood. Compare files, folders and images, resolve three-way merges, with Git integration and a terminal mode for coding agents.",
           tags: ["open source", "dev tools", "alpha"],
         },
         {
@@ -346,7 +346,7 @@ export const dictionaries = {
           tags: ["código abierto", "python", "llmops"],
         },
         {
-          copy: "Una herramienta rápida y libre de diff y merge para macOS y Linux — una reescritura de Meld en Blood. Compara archivos, carpetas e imágenes, resuelve merges a tres vías, con integración Git y un modo terminal para agentes de código.",
+          copy: "Una herramienta rápida y libre de diff y merge para macOS (Apple silicon) y Linux — una reescritura de Meld en Blood. Compara archivos, carpetas e imágenes, resuelve merges a tres vías, con integración Git y un modo terminal para agentes de código.",
           tags: ["código abierto", "dev tools", "alpha"],
         },
         {
