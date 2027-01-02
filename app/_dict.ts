@@ -314,7 +314,7 @@ export const dictionaries = {
       body: "Have a product, an idea, or an AI system that needs hardening? Tell us about it — we read every message.",
       cta: "Start a conversation",
     },
-    footer: "© 2026 mnemonica.ai · built with ☕ & big imagination",
+    footer: "mnemonica.ai · built with ☕ & big imagination",
     meta: {
       title: "mnemonica.ai — Indie AI Lab",
       description:
@@ -622,7 +622,7 @@ export const dictionaries = {
       body: "¿Tienes un producto, una idea o un sistema de IA que necesita blindaje? Cuéntanos — leemos cada mensaje.",
       cta: "Inicia una conversación",
     },
-    footer: "© 2026 mnemonica.ai · hecho con ☕ y gran imaginación",
+    footer: "mnemonica.ai · hecho con ☕ y gran imaginación",
     meta: {
       title: "mnemonica.ai — Laboratorio indie de IA",
       description:

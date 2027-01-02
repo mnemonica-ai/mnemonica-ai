@@ -18,7 +18,7 @@ export function Footer({ t }: { t: string }) {
         <Wordmark size={15} />
       </div>
       <span className="font-mono" style={{ fontSize: 12, color: "#6f6790" }}>
-        {t}
+        © {new Date().getFullYear()} {t}
       </span>
     </footer>
   );
